@@ -2,3 +2,9 @@
 
 # macOS default is 13
 font-size = 12
+
+# Spread leftover space evenly around the edges
+window-padding-balance = true
+
+# Fewer display glitches over SSH
+shell-integration-features = ssh-terminfo,ssh-env
