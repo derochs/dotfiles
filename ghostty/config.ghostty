@@ -10,3 +10,6 @@ window-padding-balance = true
 shell-integration-features = ssh-terminfo,ssh-env
 
 theme = Monokai Classic
+
+# Shift+Enter: new line in Claude Code (sent as Option+Enter, also passes through tmux)
+keybind = shift+enter=text:\x1b\r
