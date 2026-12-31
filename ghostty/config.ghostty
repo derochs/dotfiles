@@ -8,3 +8,5 @@ window-padding-balance = true
 
 # Fewer display glitches over SSH
 shell-integration-features = ssh-terminfo,ssh-env
+
+theme = Monokai Classic
