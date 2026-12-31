@@ -1,6 +1,6 @@
 # dotfiles
 
-My tmux configuration.
+My tmux and Ghostty configuration.
 
 ## Install
 
@@ -8,9 +8,13 @@ My tmux configuration.
 git clone https://github.com/derochs/dotfiles.git ~/dotfiles
 ln -sf ~/dotfiles/.tmux.conf ~/.tmux.conf
 tmux source-file ~/.tmux.conf   # or Ctrl+a R inside tmux
+
+# Ghostty (macOS), reload with Cmd+Shift+comma
+mkdir -p ~/Library/Application\ Support/com.mitchellh.ghostty
+ln -sf ~/dotfiles/ghostty/config.ghostty ~/Library/Application\ Support/com.mitchellh.ghostty/config.ghostty
 ```
 
-## Keys
+## tmux keys
 
 Prefix is `Ctrl+a`.
 

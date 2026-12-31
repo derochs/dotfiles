@@ -1,0 +1,4 @@
+# Reload with Cmd+Shift+comma. Docs: https://ghostty.org/docs/config
+
+# macOS default is 13
+font-size = 12
